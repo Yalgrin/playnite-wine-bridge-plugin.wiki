@@ -59,4 +59,4 @@ which launcher you want to use for that action.
 
 ### Known issues
 
-See [Issues.md](Issues.md) for details.
+See [Issues](Issues) for details.

@@ -27,11 +27,11 @@ extension repository.
 
 ## Library integrations
 
-See [Libraries.md](Libraries.md) for details.
+See [Libraries](Libraries) for details.
 
 ### Emulators
 
-See [Emulators.md](Emulators.md) for details.
+See [Emulators](Emulators) for details.
 
 ### Custom play actions
 

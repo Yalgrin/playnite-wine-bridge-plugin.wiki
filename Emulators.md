@@ -79,4 +79,4 @@ Again, it's the same as on Windows. When specifying the ROM path, you use the **
 
 ### Known issues
 
-See [Issues.md](Issues.md) for details.
+See [Issues](Issues) for details.
