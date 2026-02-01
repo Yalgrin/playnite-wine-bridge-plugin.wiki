@@ -6,7 +6,7 @@
 |     Heroic     |                    GOG<br/>Amazon<br/>Epic                    |             ✅             | ⚠️ <br/>Cannot install/uninstall from Playnite; it will launch Heroic client for you to do that manually. After it completes Playnite will properly detect it. |     ✅     |
 |     Lutris     | GOG<br/>Amazon<br/>Epic<br/>EA App<br/>Battle.net<br/>Itch.io |             ✅             |     ️⚠️ <br/>Cannot uninstall games from Playnite; it will launch Lutris for you to do that manually. After it completes Playnite will properly detect it.     |     ✅     |
 
-### Library configuration
+## Library configuration
 
 In the best case scenario, you should be able to use the plugin without much configuration. All the paths for the
 necessary launchers should be detected automatically.
@@ -51,12 +51,12 @@ After that, go to the Integrations tab and select the ones you want to use.
 ![Example configuration](assets/libraryIntegrations.png "Example configuration")
 </details>
 
-### Usage
+## Usage
 
 Supported libraries should work more or less the same as on Windows. All install, uninstall and launch actions will be
 redirected to the target launcher. If you select multiple integrations for the same library, you will be prompted
 which launcher you want to use for that action.
 
-### Known issues
+## Known issues
 
 See [Issues](Issues) for details.

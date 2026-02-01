@@ -1,4 +1,4 @@
-### Plugin configuration
+## Plugin configuration
 
 Emulator configuration is slightly more involved. You have to specify the path to each emulator executable you want to
 use. All the Playnite supported emulators should work if they have a Linux version and use the same command line
@@ -20,7 +20,7 @@ arguments as their Windows counterparts.
 
 </details>
 
-### Emulator configuration
+## Emulator configuration
 
 As for the regular Playnite emulator configuration, little has changed. You specify each emulator in the **Configure
 Emulators** menu as usual.
@@ -52,7 +52,7 @@ The rest of the settings you fill out the same way as on Windows. It's worth not
 The above configuration will make so that the game ROM file running in this "emulator" will be opened in Kate.
 </details>
 
-### Auto-scan ROMs
+## Auto-scan ROMs
 
 Scanning for ROMs should work mostly out of the box. The only exceptions are emulators that use Powershell scripts for ROM import, so: RPCS3, ShadPS4 and ScummVM.
 
@@ -65,7 +65,7 @@ Everything looks and works as expected. It's worth noting that the **Scan folder
 
 </details>
 
-### Manual ROM configuration
+## Manual ROM configuration
 
 Again, it's the same as on Windows. When specifying the ROM path, you use the **Windows path**. If running through a Linux emulator, it will be automatically converted to the Linux path.
 
@@ -77,6 +77,6 @@ Again, it's the same as on Windows. When specifying the ROM path, you use the **
 
 </details>
 
-### Known issues
+## Known issues
 
 See [Issues](Issues) for details.

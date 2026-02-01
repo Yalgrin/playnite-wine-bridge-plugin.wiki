@@ -8,7 +8,7 @@ The plugin is designed to fix certain issues caused by running Playnite under Wi
 integrations and game launching. It aims to restore the original Windows experience as much as possible. It will not
 fix any issues with the Playnite UI itself.
 
-### Playnite installation
+## Playnite installation
 
 You need to have Playnite running inside a Wine prefix. Here are some general tips on setting this up:
 
@@ -29,14 +29,14 @@ extension repository.
 
 See [Libraries](Libraries) for details.
 
-### Emulators
+## Emulators
 
 See [Emulators](Emulators) for details.
 
-### Custom play actions
+## Custom play actions
 
 //TODO
 
-### Known issues
+## Known issues
 
 //TODO
