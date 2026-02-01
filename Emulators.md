@@ -5,7 +5,7 @@ use. All the Playnite supported emulators should work if they have a Linux versi
 arguments as their Windows counterparts.
 
 <details>
-<summary>Example configuration</summary>
+<summary><b>Example configuration</b></summary>
 
 ![Example configuration](assets/emulatorConfiguration.png "Example configuration")
 
@@ -28,7 +28,7 @@ Emulators** menu as usual.
 Since in Linux you don't really install apps to their specific directories, you don't need to specify the **Installation Folder**, but the emulator import functionality doesn't work.
 
 <details>
-<summary>Example - built-in emulator</summary>
+<summary><b>Example - built-in emulator</b></summary>
 
 ![Example built-in configuration](assets/emulatorPlayniteConfig.png "Example built-in configuration")
 
@@ -37,7 +37,7 @@ In this example, we have **ares** emulator configured as a built-in emulator. We
 </details>
 
 <details>
-<summary>Example - custom emulator</summary>
+<summary><b>Example - custom emulator</b></summary>
 
 ![Example built-in configuration](assets/emulatorPlayniteCustomConfig.png "Example built-in configuration")
 
@@ -57,7 +57,7 @@ The above configuration will make so that the game ROM file running in this "emu
 Scanning for ROMs should work mostly out of the box. The only exceptions are emulators that use Powershell scripts for ROM import, so: RPCS3, ShadPS4 and ScummVM.
 
 <details>
-<summary>Example configuration</summary>
+<summary><b>Example configuration</b></summary>
 
 ![Example configuration](assets/emulatorScan.png "Example configuration")
 
@@ -70,7 +70,7 @@ Everything looks and works as expected. It's worth noting that the **Scan folder
 Again, it's the same as on Windows. When specifying the ROM path, you use the **Windows path**. If running through a Linux emulator, it will be automatically converted to the Linux path.
 
 <details>
-<summary>Example</summary>
+<summary><b>Example</b></summary>
 
 ![Installation tab](assets/gameRoms.png "Installation tab")
 ![Actions tab](assets/gameEmulatorAction.png "Actions tab")

@@ -12,13 +12,13 @@ In the best case scenario, you should be able to use the plugin without much con
 necessary launchers should be detected automatically.
 
 <details>
-<summary>Example configuration</summary>
+<summary><b>Example configuration</b></summary>
 
 ![Example configuration](assets/libraryBasicConfig.png "Example configuration")
 </details>
 
 <details>
-<summary>Details</summary>
+<summary><b>Details</b></summary>
 
 - **Tracking directory (Linux)** - directory used to track running processes from Wine. By default, it's set to `/tmp`
   folder. You can leave it as is.
@@ -46,7 +46,7 @@ necessary launchers should be detected automatically.
 After that, go to the Integrations tab and select the ones you want to use.
 
 <details>
-<summary>Example configuration</summary>
+<summary><b>Example configuration</b></summary>
 
 ![Example configuration](assets/libraryIntegrations.png "Example configuration")
 </details>
