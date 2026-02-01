@@ -8,6 +8,14 @@ The plugin is designed to fix certain issues caused by running Playnite under Wi
 integrations and game launching. It aims to restore the original Windows experience as much as possible. It will not
 fix any issues with the Playnite UI itself.
 
+## Features
+
+- [integration for Playnite libraries such as Steam, GOG, Epic etc.](Libraries)
+- [emulator support](Emulators)
+- [play actions for any supported launcher and custom actions](Play-Actions)
+- [custom tools](Tools)
+- open folders and links inside default apps in Linux
+
 ## Playnite installation
 
 You need to have Playnite running inside a Wine prefix. Here are some general tips on setting this up:
@@ -24,18 +32,6 @@ You can use [this Lutris installation script](https://lutris.net/games/playnite/
 
 Install any library extensions you want to use with Playnite. Install this plugin from the official Playnite
 extension repository.
-
-## Library integrations
-
-See [Libraries](Libraries) for details.
-
-## Emulators
-
-See [Emulators](Emulators) for details.
-
-## Custom play actions
-
-//TODO
 
 ## Known issues
 

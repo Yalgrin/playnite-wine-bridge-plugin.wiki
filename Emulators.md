@@ -56,12 +56,12 @@ The above configuration will make so that the game ROM file running in this "emu
 
 Scanning for ROMs should work mostly out of the box. The only exceptions are emulators that use Powershell scripts for ROM import, so: RPCS3, ShadPS4 and ScummVM.
 
+It's worth noting that the **Scan folder** needs to contain the **Windows path** for the folder you want to scan.
+
 <details>
 <summary><b>Example configuration</b></summary>
 
 ![Example configuration](assets/emulatorScan.png "Example configuration")
-
-Everything looks and works as expected. It's worth noting that the **Scan folder** needs to contain the **Windows path** for the folder you want to scan.
 
 </details>
 
