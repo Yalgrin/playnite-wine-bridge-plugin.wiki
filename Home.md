@@ -35,4 +35,4 @@ extension repository.
 
 ## Known issues
 
-//TODO
+See [Issues](Issues) for details.
