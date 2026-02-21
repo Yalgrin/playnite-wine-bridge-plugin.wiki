@@ -17,15 +17,25 @@ In the future, I might try to reimplement for example, the pre- and post-launch 
 
 #### Random Wine windows pop-up
 
+There are many reasons why this might happen, such as:
+
+- you're running Playnite using Proton/ProtonGE
+
+Don't use Proton/ProtonGE for running Playnite. Use regular Wine instead.
+
+- missing script permissions
+
 It's possible that the Linux script has not been assigned proper permissions. Use the following commands to assign them
 manually.
 
 ```shell
 # Checks the execution permissions for the script
 ls -al <wine_prefix_path>/drive_c/users/<user>/AppData/Roaming/Playnite/Extensions/Yalgrin_WineBridgePlugin/Resources/run-in-linux.sh
+ls -al <wine_prefix_path>/drive_c/users/<user>/AppData/Roaming/Playnite/Extensions/Yalgrin_WineBridgePlugin/Resources/open-file-picker.sh
 
 # Sets the execution permissions for the script
 chmod a+x <wine_prefix_path>/drive_c/users/<user>/AppData/Roaming/Playnite/Extensions/Yalgrin_WineBridgePlugin/Resources/run-in-linux.sh
+chmod a+x <wine_prefix_path>/drive_c/users/<user>/AppData/Roaming/Playnite/Extensions/Yalgrin_WineBridgePlugin/Resources/open-file-picker.sh
 ```
 
 #### The game launches from the terminal, but the same command doesn't work from Playnite (emulator/play action/tool)

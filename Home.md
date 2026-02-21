@@ -20,7 +20,7 @@ fix any issues with the Playnite UI itself.
 
 You need to have Playnite running inside a Wine prefix. Here are some general tips on setting this up:
 
-- use Wine 9 or above,
+- use Wine 9 or above, don't use Proton/ProtonGE
 - use `winetricks` to install `corefonts dotnet48 win10` inside the target prefix,
 - after the app is installed, enable the following option: Settings > Advanced >
   Disable hardware acceleration
