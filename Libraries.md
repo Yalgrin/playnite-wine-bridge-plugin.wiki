@@ -1,10 +1,11 @@
 ## Library integrations
 
-| Linux launcher |                     Integrated libraries                      | Detecting installed games |                                                                 Installation & uninstallation                                                                  | Launching |
-|:--------------:|:-------------------------------------------------------------:|:-------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------:|
-|     Steam      |                             Steam                             |             ✅             |                                                                               ✅                                                                                |     ✅     |
-|     Heroic     |                    GOG<br/>Amazon<br/>Epic                    |             ✅             | ⚠️ <br/>Cannot install/uninstall from Playnite; it will launch Heroic client for you to do that manually. After it completes Playnite will properly detect it. |     ✅     |
-|     Lutris     | GOG<br/>Amazon<br/>Epic<br/>EA App<br/>Battle.net<br/>Itch.io |             ✅             |     ️⚠️ <br/>Cannot uninstall games from Playnite; it will launch Lutris for you to do that manually. After it completes Playnite will properly detect it.     |     ✅     |
+| Linux launcher |                     Integrated libraries                      | Detecting installed games |                                                                 Installation & uninstallation                                                                  | Launching | Notes                                     | 
+|:--------------:|:-------------------------------------------------------------:|:-------------------------:|:--------------------------------------------------------------------------------------------------------------------------------------------------------------:|:---------:|-------------------------------------------|
+|     Steam      |                             Steam                             |             ✅             |                                                                               ✅                                                                                |     ✅     |                                           |
+|     Heroic     |                    GOG<br/>Amazon<br/>Epic                    |             ✅             | ⚠️ <br/>Cannot install/uninstall from Playnite; it will launch Heroic client for you to do that manually. After it completes Playnite will properly detect it. |     ✅     |                                           |
+|     Lutris     | GOG<br/>Amazon<br/>Epic<br/>EA App<br/>Battle.net<br/>Itch.io |             ✅             |     ️⚠️ <br/>Cannot uninstall games from Playnite; it will launch Lutris for you to do that manually. After it completes Playnite will properly detect it.     |     ✅     |                                           |
+|    Itch.io     |                            Itch.io                            |             ✅             |                                                                               ️✅                                                                               |     ✅     | Requires **Advanced process integration** |
 
 ## Library configuration
 
@@ -40,6 +41,13 @@ necessary launchers should be detected automatically.
     - For native installation - `/home/<user>/.local/share/lutris` and `lutris`
     - For flatpak installation - `/home/<user>/.var/app/net.lutris.Lutris/data/lutris` and
       `flatpak run net.lutris.Lutris`
+- **Itch.io data path (Linux)** and **Itch.io executable path (Linux)** – paths to Itch.io data folder and executable.
+  The
+  data folder is the one containing folders such `apps` and `broth`. Typical
+  configurations:
+  - For native installation - `/home/<user>/.config/itch` and `/home/<user>/.itch/itch`
+  - For flatpak installation - `/home/<user>/.var/app/io.itch.itch/config/itch` and
+    `flatpak run io.itch.itch`
 
 </details>
 
