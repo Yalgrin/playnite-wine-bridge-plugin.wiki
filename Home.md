@@ -27,11 +27,31 @@ You need to have Playnite running inside a Wine prefix. Here are some general ti
 - alternatively, you can try using a virtual desktop if you want to keep the hardware acceleration. The UI should be
   less glitchy than when you're not using it.
 - don't use `gamemoderun` and similar tools.
+- if you're using Lutris, check the "Disable Lutris Runtime" option
 
 You can use [this Lutris installation script](https://lutris.net/games/playnite/) (specifically the one with the "Latest version") for a semi-automatic setup.
 
 Install any library extensions you want to use with Playnite. Install this plugin from the official Playnite
 extension repository.
+
+## Playnite 11 Alpha support
+
+The update for P11 is being worked on. As for running the app itself, feel free to use
+the [Lutris installation script](https://lutris.net/games/playnite/). Otherwise, here are some general tips on setting
+this up:
+
+- use some of the latest versions of Wine (tested on 11), don't use Proton/ProtonGE
+- setup the prefix as 64-bit,
+- use `winetricks` to install `corefonts win11` inside the target prefix,
+- install [.NET Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) inside the prefix,
+- download and extract the [Playnite 11 Alpha](https://api.playnite.link/docs/wpfdevel11/manual/changelog.html) and
+  extract the archive to a directory inside the prefix,
+- download the [SQLite Precompiled binaries for Windows (x64)](https://www.sqlite.org/download.html), extract it into
+  the Playnite folder, rename files to `sqlite3.x64.dll` and `sqlite3.x64.def`,
+- run the following command inside the prefix: `reg add "HKEY_CURRENT_USER\Software\Classes" /f`
+- if the app looks glitchy, disable the following option: Settings -> Advanced -> Hardware UI acceleration
+- don't use `gamemoderun` and similar tools.
+- if you're using Lutris, check the "Disable Lutris Runtime" option
 
 ## Known issues
 
