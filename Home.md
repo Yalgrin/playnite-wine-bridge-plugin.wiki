@@ -43,7 +43,7 @@ this up:
 - use some of the latest versions of Wine (tested on 11), don't use Proton/ProtonGE
 - setup the prefix as 64-bit,
 - use `winetricks` to install `corefonts win11` inside the target prefix,
-- install [.NET Desktop Runtime](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) inside the prefix,
+- install [.NET Desktop Runtime (x64)](https://dotnet.microsoft.com/en-us/download/dotnet/10.0) inside the prefix,
 - download and extract the [Playnite 11 Alpha](https://api.playnite.link/docs/wpfdevel11/manual/changelog.html) and
   extract the archive to a directory inside the prefix,
 - download the [SQLite Precompiled binaries for Windows (x64)](https://www.sqlite.org/download.html), extract it into
