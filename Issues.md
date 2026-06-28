@@ -38,6 +38,10 @@ chmod a+x <wine_prefix_path>/drive_c/users/<user>/AppData/Roaming/Playnite/Exten
 chmod a+x <wine_prefix_path>/drive_c/users/<user>/AppData/Roaming/Playnite/Extensions/Yalgrin_WineBridgePlugin/Resources/open-file-picker.sh
 ```
 
+- the wine prefix is located in a directory with double quotes in the path
+
+Move the prefix to a directory without double quotes in the path.
+
 #### The game launches from the terminal, but the same command doesn't work from Playnite (emulator/play action/tool)
 
 Might be an issue caused by running Wayland on your main system. Try adding the following environment variable to the specific command:
